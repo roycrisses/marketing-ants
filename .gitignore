@@ -1,0 +1,5 @@
+node_modules/
+.next/
+.devin/
+*.tsbuildinfo
+next-env.d.ts
