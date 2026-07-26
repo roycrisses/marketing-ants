@@ -34,9 +34,9 @@ const navigation = [
 ];
 
 const socialLinks = [
-  { icon: Instagram, href: "#", label: "Instagram" },
-  { icon: Linkedin, href: "#", label: "LinkedIn" },
-  { icon: Twitter, href: "#", label: "Twitter" },
+  { icon: Instagram, href: "https://instagram.com/marketingants", label: "Instagram" },
+  { icon: Linkedin, href: "https://linkedin.com/company/marketingants", label: "LinkedIn" },
+  { icon: Twitter, href: "https://twitter.com/marketingants", label: "Twitter" },
   { icon: Mail, href: "mailto:hello@marketingants.com", label: "Email" },
 ];
 
@@ -52,6 +52,9 @@ export default function Footer() {
             </Link>
             <p className="max-w-xs text-sm leading-relaxed text-[#7A7A7A]">
               #your business Growth || Our Responsibility. We are a creative Social Media agency.
+            </p>
+            <p className="text-sm text-[#7A7A7A]">
+              +977-9705666678
             </p>
             <div className="flex items-center gap-3">
               {socialLinks.map((social) => (
